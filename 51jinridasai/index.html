@@ -1,0 +1,929 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51今日大赛_每日大赛赛事汇总_51今日大赛赛程</title>
+<meta name="description" content="51今日大赛与每日大赛官方信息页，汇总每日赛程、赛果速览、参赛方式与规则说明，帮助选手和观众一站式了解51今日大赛。">
+<meta name="keywords" content="51今日大赛,每日大赛,51今日大赛赛程,每日大赛报名">
+<link rel="canonical" href="https://www.51jinrisaishi.example/">
+<meta property="og:title" content="51今日大赛_每日大赛赛事汇总_51今日大赛赛程">
+<meta property="og:description" content="51今日大赛与每日大赛官方信息页，汇总每日赛程、赛果速览、参赛方式与规则说明。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "51今日大赛",
+  "alternateName": "每日大赛",
+  "url": "https://www.51jinrisaishi.example/",
+  "logo": "https://www.51jinrisaishi.example/logo.png",
+  "description": "51今日大赛是聚焦每日赛事运营的信息平台，提供每日大赛赛程发布、赛果速览、参赛指南与规则解读。",
+  "foundingDate": "2019-03-01",
+  "areaServed": "CN",
+  "sameAs": [
+    "https://www.51jinrisaishi.example/weibo",
+    "https://www.51jinrisaishi.example/douyin"
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "51今日大赛每天几点开赛？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "每日大赛通常在上午10:00开放签到，14:00正式开赛，晚间21:30公布当日成绩，具体以当日赛程公告为准。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "新手参加每日大赛需要准备什么？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "完成实名注册、选择参赛组别、提交报名表即可。建议提前阅读规则说明，并保留参赛作品的原始素材。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "如何查询51今日大赛的历史赛果？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "在赛果速览板块使用关键词筛选或搜索框输入日期与组别，即可查看对应的每日大赛成绩记录。"
+      }
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#2f4bff;
+  --brand-deep:#1c2f9e;
+  --brand-soft:#e8ecff;
+  --accent:#ff7a3d;
+  --ink:#1b2233;
+  --ink-2:#414a63;
+  --muted:#6b7591;
+  --line:#dfe4f2;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --ok:#12a171;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(31,45,102,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em}
+h1{font-size:clamp(1.7rem,3.6vw,2.75rem)}
+h2{font-size:clamp(1.3rem,2.4vw,1.9rem)}
+h3{font-size:clamp(1.05rem,1.6vw,1.22rem)}
+p{margin:0 0 1em}
+ul{margin:0 0 1em;padding-left:1.2em}
+.wrap{width:min(92%,var(--maxw));margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:64px;
+}
+.logo{
+  font-weight:800;font-size:1.2rem;letter-spacing:.5px;
+  display:flex;align-items:center;gap:.5rem;color:var(--ink);
+}
+.logo .dot{
+  width:26px;height:26px;border-radius:8px;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.78rem;font-weight:700;
+}
+.logo span.txt{background:linear-gradient(90deg,var(--brand-deep),var(--brand));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1.15rem;color:var(--ink);cursor:pointer;
+}
+.main-nav ul{
+  display:flex;gap:.35rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.5rem .8rem;border-radius:10px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:.2s;
+}
+.main-nav a:hover{background:var(--brand-soft);color:var(--brand-deep);text-decoration:none}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;padding:.5rem 1.05rem;border-radius:999px;font-size:.9rem;
+  font-weight:600;white-space:nowrap;transition:.25s;
+}
+.header-cta:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(47,75,255,.35);text-decoration:none}
+
+@media(max-width:900px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    display:none;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem .9rem;gap:.1rem}
+  .main-nav a{padding:.75rem .6rem}
+  .header-cta{display:none}
+}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 12% -10%,rgba(47,75,255,.20),transparent 60%),
+    radial-gradient(700px 380px at 92% 10%,rgba(255,122,61,.18),transparent 62%),
+    linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);
+  padding:clamp(2rem,5vw,4rem) 0 clamp(2rem,4vw,3rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center}
+.badge-row{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1rem}
+.badge{
+  font-size:.78rem;font-weight:600;padding:.28rem .72rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand-deep);border:1px solid #d2daff;
+}
+.badge.warm{background:#fff1e8;color:#b8490f;border-color:#ffdcc6}
+.lead{font-size:clamp(1rem,1.4vw,1.08rem);color:var(--ink-2);max-width:56ch}
+.hero-meta{display:flex;flex-wrap:wrap;gap:1.6rem;margin:1.4rem 0}
+.hero-meta div{min-width:88px}
+.hero-meta b{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-meta small{color:var(--muted);font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.72rem 1.4rem;border-radius:12px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;font-family:inherit;
+}
+.btn-primary{background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(47,75,255,.34);text-decoration:none}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:#c9d3ff}
+.btn-ghost:hover{background:var(--brand-soft);text-decoration:none}
+.hero-card{
+  background:#fff;border:1px solid var(--line);border-radius:20px;
+  box-shadow:var(--shadow);padding:1.2rem;
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover}
+.hero-card .cap{font-size:.84rem;color:var(--muted);margin:.75rem 0 0}
+@media(max-width:860px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .hero-card{order:-1}
+}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.sec-head{max-width:66ch;margin-bottom:1.6rem}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.12em;
+  color:var(--brand);text-transform:uppercase;margin-bottom:.4rem;
+}
+.sec-head h2{margin-bottom:.5rem}
+.sec-head p{color:var(--ink-2);margin-bottom:0}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* ---------- cards ---------- */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d0ff}
+.card h3{margin-bottom:.5rem}
+.card p{margin-bottom:0;color:var(--ink-2);font-size:.94rem}
+.icon{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;margin-bottom:.85rem;
+}
+
+/* ---------- schedule table ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.2rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1;min-width:220px;
+}
+.search-box input{
+  border:none;outline:none;background:none;font:inherit;font-size:.92rem;
+  flex:1;color:var(--ink);padding:.35rem 0;
+}
+.search-box .clear{
+  border:none;background:var(--brand-soft);color:var(--brand-deep);
+  border-radius:999px;padding:.3rem .8rem;font-size:.82rem;cursor:pointer;font-family:inherit;
+}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px}
+th,td{padding:.85rem 1rem;text-align:left;font-size:.93rem;border-bottom:1px solid var(--line)}
+th{background:var(--brand-soft);color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr{transition:background .2s}
+tbody tr:hover{background:#f7f9ff}
+tbody tr:last-child td{border-bottom:none}
+.tag{
+  display:inline-block;padding:.12rem .6rem;border-radius:999px;font-size:.78rem;
+  background:#eef2ff;color:var(--brand-deep);font-weight:600;
+}
+.tag.on{background:#e6f7f0;color:var(--ok)}
+.tag.warm{background:#fff1e8;color:#b8490f}
+.empty{padding:1.6rem;text-align:center;color:var(--muted)}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1rem;counter-reset:s}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.2rem 1.2rem;transition:.25s;
+}
+.step:hover{border-color:#c6d0ff;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-14px;left:1.2rem;
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));
+  color:#fff;font-size:.86rem;font-weight:700;
+}
+.step h3{margin:.6rem 0 .45rem;font-size:1.05rem}
+.step p{font-size:.92rem;color:var(--ink-2);margin:0}
+
+/* ---------- results / interactive cards ---------- */
+.result-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1.25rem;display:flex;flex-direction:column;gap:.7rem;
+  transition:.25s;
+}
+.result-card:hover{border-color:#c6d0ff;box-shadow:var(--shadow);transform:translateY(-3px)}
+.rc-head{display:flex;justify-content:space-between;align-items:center;gap:.6rem}
+.rc-head h3{margin:0;font-size:1.05rem}
+.rc-meta{font-size:.83rem;color:var(--muted)}
+.rc-body{font-size:.92rem;color:var(--ink-2);margin:0}
+.rc-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:.4rem}
+.mini{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.32rem .8rem;font-size:.83rem;color:var(--ink-2);cursor:pointer;
+  font-family:inherit;transition:.2s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-deep);background:#f7f9ff}
+.mini.liked{background:#fff1e8;border-color:#ffd0b3;color:#b8490f}
+.mini.saved{background:#e6f7f0;border-color:#b8e6d3;color:var(--ok)}
+
+/* ---------- article list ---------- */
+.news{display:grid;gap:1.1rem}
+.news-item{
+  display:grid;grid-template-columns:180px 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:.25s;
+}
+.news-item:hover{box-shadow:var(--shadow);border-color:#c6d0ff}
+.news-item img{width:100%;height:100%;min-height:130px;object-fit:cover}
+.news-body{padding:1.1rem 1.2rem 1.2rem 0}
+.news-body h3{font-size:1.05rem;margin-bottom:.4rem}
+.news-body p{font-size:.92rem;color:var(--ink-2);margin-bottom:.5rem}
+.news-body .meta{font-size:.8rem;color:var(--muted)}
+@media(max-width:620px){
+  .news-item{grid-template-columns:1fr}
+  .news-body{padding:0 1.1rem 1.1rem}
+  .news-item img{height:170px}
+}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;font:inherit;
+  font-weight:600;color:var(--ink);padding:1rem 1.1rem;cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f9ff}
+.faq-q .sign{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* ---------- stats strip ---------- */
+.stats{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:1rem;
+  background:linear-gradient(135deg,#1c2f9e,#2f4bff);color:#fff;
+  border-radius:22px;padding:1.8rem 1.4rem;text-align:center;
+}
+.stats b{display:block;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.2}
+.stats span{font-size:.86rem;opacity:.88}
+
+/* ---------- footer ---------- */
+.site-footer{
+  background:#141b34;color:#c3cbe4;padding:clamp(2rem,4vw,3rem) 0 1.4rem;margin-top:1rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer a{color:#c3cbe4}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.5rem;font-size:.9rem}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1.1rem;
+  font-size:.83rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+}
+@media(max-width:780px){
+  .footer-grid{grid-template-columns:1fr;gap:1.4rem}
+}
+
+/* ---------- floating ---------- */
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.4rem;z-index:60;
+  width:46px;height:46px;border-radius:14px;border:none;cursor:pointer;
+  background:linear-gradient(135deg,var(--brand),var(--brand-deep));color:#fff;
+  font-size:1.1rem;box-shadow:0 8px 22px rgba(47,75,255,.4);
+  opacity:0;visibility:hidden;transition:.28s;
+}
+#toTop.show{opacity:1;visibility:visible}
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:rgba(20,27,52,.95);color:#fff;padding:.7rem 1.2rem;border-radius:12px;
+  font-size:.9rem;z-index:80;opacity:0;pointer-events:none;transition:.3s;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="51今日大赛 首页">
+      <span class="dot">51</span>
+      <span class="txt">51今日大赛</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">大赛简介</a></li>
+        <li><a href="#schedule">每日赛程</a></li>
+        <li><a href="#join">参赛方式</a></li>
+        <li><a href="#results">赛果速览</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#join">立即报名每日大赛</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="badge-row">
+          <span class="badge">每日大赛官方信息页</span>
+          <span class="badge warm">2026 冬季赛季进行中</span>
+        </div>
+        <h1 id="heroTitle">51今日大赛：每天一场，看得懂的每日大赛</h1>
+        <p class="lead">51今日大赛是面向大众选手与观赛用户的每日赛事平台。我们每天固定时间发布赛程、开放报名、实时更新战况，并在当晚公布成绩。无论你是第一次参加每日大赛，还是长期关注赛果的老朋友，都能在这里找到清晰的赛程信息、可信的规则说明与完整的成绩记录。</p>
+        <div class="hero-meta">
+          <div><b>365</b><small>全年开赛天数</small></div>
+          <div><b>12</b><small>参赛组别</small></div>
+          <div><b>8.6万</b><small>累计参赛人次</small></div>
+          <div><b>21:30</b><small>每日成绩公布</small></div>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日赛程</a>
+          <a class="btn btn-ghost" href="#join">了解参赛方式</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=900&q=70" alt="51今日大赛每日赛场，选手在哨声前集中检录" loading="lazy">
+        <p class="cap">每日大赛赛前检录现场：所有组别统一在开赛前 40 分钟完成签到。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 -->
+  <section id="about" class="alt" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About</span>
+        <h2 id="aboutTitle">51今日大赛是什么样的赛事</h2>
+        <p>我们相信，赛事的意义不在于门槛高低，而在于每天都可以重新开始。51今日大赛把「每天都有比赛」作为基本承诺，用固定的节奏、透明的规则和公开的成绩，让每日大赛成为一件可以长期坚持的小事。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">日</div>
+          <h3>每天开赛，节奏稳定</h3>
+          <p>每日大赛全年不停歇。工作日上午 10:00 开放签到，下午 14:00 正式开赛，晚间 21:30 公布当日成绩。固定的时间轴让参赛者可以提前规划，不必为赛程反复确认。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">组</div>
+          <h3>十二个组别，各有人群</h3>
+          <p>从新人体验组到进阶竞技组，51今日大赛按水平与项目细分十二个组别。所有组别使用同一套计分逻辑，但难度与时长不同，选手可以按自身情况自由选择。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">公</div>
+          <h3>规则公开，成绩可查</h3>
+          <p>每日大赛的评分细则、计时方式与争议处理流程全部公开。每一场赛果都会留存记录，选手可在赛果速览中按日期与组别检索历史成绩。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程 -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Schedule</span>
+        <h2 id="scheduleTitle">51今日大赛每日赛程安排</h2>
+        <p>下表为近七日每日大赛的赛程列表。你可以按组别筛选，也可以直接输入组别名称或日期关键词检索。赛程以当日公告为准，遇特殊天气或场地调整会提前在赛事资讯中更新。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div class="chips" role="group" aria-label="按组别筛选每日赛程">
+          <button class="chip" data-group="all" aria-pressed="true">全部组别</button>
+          <button class="chip" data-group="新人" aria-pressed="false">新人体验组</button>
+          <button class="chip" data-group="竞速" aria-pressed="false">竞速组</button>
+          <button class="chip" data-group="技巧" aria-pressed="false">技巧组</button>
+          <button class="chip" data-group="团队" aria-pressed="false">团队赛</button>
+        </div>
+        <div class="search-box">
+          <label for="scheduleSearch" class="visually-hidden" style="position:absolute;left:-9999px">搜索赛程</label>
+          <input id="scheduleSearch" type="search" placeholder="输入日期或组别，如 2026-12-05" autocomplete="off">
+          <button class="clear" id="clearSearch" type="button">清除</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="scheduleTable">
+          <caption style="position:absolute;left:-9999px">51今日大赛近七日每日赛程</caption>
+          <thead>
+            <tr>
+              <th scope="col">日期</th>
+              <th scope="col">组别</th>
+              <th scope="col">开赛时间</th>
+              <th scope="col">场地</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-group="新人"><td>2026-12-03</td><td>新人体验组</td><td>14:00</td><td>东区训练场</td><td><span class="tag on">报名中</span></td></tr>
+            <tr data-group="竞速"><td>2026-12-03</td><td>竞速组</td><td>15:30</td><td>中央赛道</td><td><span class="tag on">报名中</span></td></tr>
+            <tr data-group="技巧"><td>2026-12-04</td><td>技巧组</td><td>14:00</td><td>技巧馆 A</td><td><span class="tag warm">即将开赛</span></td></tr>
+            <tr data-group="团队"><td>2026-12-04</td><td>团队赛</td><td>19:00</td><td>综合馆</td><td><span class="tag warm">即将开赛</span></td></tr>
+            <tr data-group="新人"><td>2026-12-05</td><td>新人体验组</td><td>14:00</td><td>东区训练场</td><td><span class="tag on">报名中</span></td></tr>
+            <tr data-group="竞速"><td>2026-12-05</td><td>竞速组</td><td>15:30</td><td>中央赛道</td><td><span class="tag">待开放</span></td></tr>
+            <tr data-group="技巧"><td>2026-12-06</td><td>技巧组</td><td>14:00</td><td>技巧馆 B</td><td><span class="tag">待开放</span></td></tr>
+            <tr data-group="团队"><td>2026-12-07</td><td>团队赛</td><td>19:00</td><td>综合馆</td><td><span class="tag">待开放</span></td></tr>
+            <tr data-group="新人"><td>2026-12-08</td><td>新人体验组</td><td>14:00</td><td>东区训练场</td><td><span class="tag">待开放</span></td></tr>
+            <tr data-group="竞速"><td>2026-12-09</td><td>竞速组</td><td>15:30</td><td>中央赛道</td><td><span class="tag">待开放</span></td></tr>
+          </tbody>
+        </table>
+        <p class="empty" id="scheduleEmpty" hidden>没有找到匹配的赛程，请更换关键词或点击“清除”重新筛选。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 参赛方式 -->
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">How to join</span>
+        <h2 id="joinTitle">如何参加每日大赛</h2>
+        <p>每日大赛的报名流程只有四步，全程线上完成。首次参赛建议提前一天注册并阅读规则说明，这样可以避免当天因资料不全而错过签到时间。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>注册账号</h3>
+          <p>使用手机号完成注册并实名认证。认证信息仅用于赛事身份校验与成绩归档，不会对外展示。</p>
+        </article>
+        <article class="step">
+          <h3>选择组别</h3>
+          <p>根据自身水平选择新人体验组、竞速组、技巧组或团队赛。组别可在赛前三小时前调整一次，开赛前不可更改。</p>
+        </article>
+        <article class="step">
+          <h3>提交报名</h3>
+          <p>填写项目信息并确认参赛时段。报名成功后会收到包含签到码的确认信息，当日凭签到码入场检录。</p>
+        </article>
+        <article class="step">
+          <h3>赛前签到</h3>
+          <p>开赛前 40 分钟到场地检录，核对器材与分组。迟到超过 10 分钟视为放弃当日比赛，成绩不计入累计。</p>
+        </article>
+      </div>
+      <div style="margin-top:1.8rem;display:flex;flex-wrap:wrap;gap:.8rem">
+        <a class="btn btn-primary" href="#faq">查看报名常见问题</a>
+        <a class="btn btn-ghost" href="#results">先看历史赛果</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛果速览 -->
+  <section id="results" aria-labelledby="resultsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Results</span>
+        <h2 id="resultsTitle">每日大赛赛果速览</h2>
+        <p>这里汇总近期每日大赛的代表性赛果与评述。你可以为喜欢的场次点赞、收藏，方便之后在个人记录中回看。所有成绩以当日裁判组公示为准。</p>
+      </div>
+
+      <div class="chips" role="group" aria-label="按标签筛选赛果" style="margin-bottom:1.2rem">
+        <button class="chip" data-rfilter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-rfilter="新人" aria-pressed="false">新人体验组</button>
+        <button class="chip" data-rfilter="竞速" aria-pressed="false">竞速组</button>
+        <button class="chip" data-rfilter="技巧" aria-pressed="false">技巧组</button>
+        <button class="chip" data-rfilter="团队" aria-pressed="false">团队赛</button>
+      </div>
+
+      <div class="grid-3" id="resultGrid">
+        <article class="result-card" data-rgroup="新人">
+          <div class="rc-head">
+            <h3>12月2日 新人体验组</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">东区训练场 · 14:00 开赛 · 共 68 人参赛</p>
+          <p class="rc-body">本场新人体验组节奏平缓，晋级线设在 82 秒。来自城西的选手林沐以 78 秒完成全程，成为当日最佳新人。裁判组评价其起跑判断稳定，后程没有明显掉速。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="126">👍 <span>126</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="result-card" data-rgroup="竞速">
+          <div class="rc-head">
+            <h3>12月2日 竞速组</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">中央赛道 · 15:30 开赛 · 共 43 人参赛</p>
+          <p class="rc-body">竞速组竞争激烈，前三名差距不足 0.6 秒。选手周叙以 61.4 秒刷新本月每日大赛最快成绩，第二圈弯道处理干净利落。本场出现两次申诉，均维持原判。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="204">👍 <span>204</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="result-card" data-rgroup="技巧">
+          <div class="rc-head">
+            <h3>12月1日 技巧组</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">技巧馆 A · 14:00 开赛 · 共 31 人参赛</p>
+          <p class="rc-body">技巧组重点考察动作完整度与衔接流畅度。选手苏禾以两套连贯动作获得 9.2 分，为当日最高分。评委指出，动作幅度与收尾控制是本周每日大赛技巧组的区分关键。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="97">👍 <span>97</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="result-card" data-rgroup="团队">
+          <div class="rc-head">
+            <h3>12月1日 团队赛</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">综合馆 · 19:00 开赛 · 共 14 支队伍</p>
+          <p class="rc-body">团队赛采用接力计分，交接失误会直接扣分。临江队在第三棒完成反超，以总分 268 分夺冠。赛后裁判组提醒，接力区的站位标记需在赛前确认清楚。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="158">👍 <span>158</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="result-card" data-rgroup="新人">
+          <div class="rc-head">
+            <h3>11月30日 新人体验组</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">东区训练场 · 14:00 开赛 · 共 52 人参赛</p>
+          <p class="rc-body">本场新人体验组增加了热身环节说明，参赛者对流程的熟悉度明显提升。当日完成率 96%，为近两周最高。多位选手表示，每日大赛的固定时间安排便于形成规律。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="88">👍 <span>88</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+
+        <article class="result-card" data-rgroup="竞速">
+          <div class="rc-head">
+            <h3>11月30日 竞速组</h3>
+            <span class="tag on">已完成</span>
+          </div>
+          <p class="rc-meta">中央赛道 · 15:30 开赛 · 共 39 人参赛</p>
+          <p class="rc-body">当日风速偏大，赛道外侧选手成绩受到影响。裁判组在赛前已提示风力情况，最终成绩按实际计时录入。选手陈砚以 63.8 秒获得第一名，与第二名相差 0.9 秒。</p>
+          <div class="rc-actions">
+            <button class="mini like" type="button" data-count="141">👍 <span>141</span></button>
+            <button class="mini save" type="button">☆ 收藏</button>
+            <button class="mini copy" type="button" data-link="#results">🔗 复制链接</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="resultEmpty" hidden>该标签下暂无赛果记录。</p>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" class="alt" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">News</span>
+        <h2 id="newsTitle">51今日大赛赛事资讯</h2>
+        <p>关于每日大赛的规则更新、场地调整、赛季统计与选手故事，都会在这里第一时间发布。建议参赛者在报名前浏览最近一期资讯，以免错过重要变更。</p>
+      </div>
+
+      <div class="news">
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=600&q=70" alt="每日大赛冬季赛季赛道调整，工作人员正在重新标线" loading="lazy">
+          <div class="news-body">
+            <h3>冬季赛季赛道标线调整完成，每日大赛计时口径保持一致</h3>
+            <p>12 月起，中央赛道完成新一轮标线维护，弯道标记更清晰。51今日大赛的计时方式与判罚口径保持不变，参赛者可放心按既有节奏备赛。</p>
+            <p class="meta">2026-12-02 · 赛事公告</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=70" alt="选手在每日大赛技巧馆进行赛前热身动作练习" loading="lazy">
+          <div class="news-body">
+            <h3>技巧组评分细则微调：衔接流畅度权重上调至 35%</h3>
+            <p>每日大赛技巧组自本月起调整评分权重，动作完整度、幅度控制、衔接流畅度三项分别占 40%、25%、35%。调整后的细则已在规则页同步更新。</p>
+            <p class="meta">2026-12-01 · 规则更新</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1571008887538-b36bb32f4571?auto=format&fit=crop&w=600&q=70" alt="团队赛选手在综合馆内进行接力棒交接练习" loading="lazy">
+          <div class="news-body">
+            <h3>团队赛接力区优化，每日大赛新增站位提示牌</h3>
+            <p>针对上月团队赛中出现的交接失误，综合馆在接力区增设站位提示牌，并由志愿者在赛前进行口头说明。51今日大赛希望在细节上减少非实力因素造成的失分。</p>
+            <p class="meta">2026-11-29 · 场地服务</p>
+          </div>
+        </article>
+
+        <article class="news-item">
+          <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=600&q=70" alt="51今日大赛选手在赛后查看每日大赛成绩单" loading="lazy">
+          <div class="news-body">
+            <h3>11 月赛季数据盘点：每日大赛参赛人次同比增长 18%</h3>
+            <p>11 月每日大赛共开赛 30 天，累计参赛 7426 人次，新人体验组完成率提升至 94%。从数据看，固定时间赛制显著降低了初次参赛者的犹豫成本。</p>
+            <p class="meta">2026-11-28 · 赛季统计</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 数据条 -->
+  <section aria-labelledby="statTitle" style="padding-top:0">
+    <div class="wrap">
+      <h2 id="statTitle" style="position:absolute;left:-9999px">每日大赛关键数据</h2>
+      <div class="stats">
+        <div><b>365</b><span>全年开赛天数</span></div>
+        <div><b>7426</b><span>11月参赛人次</span></div>
+        <div><b>94%</b><span>新人组完成率</span></div>
+        <div><b>12</b><span>常设参赛组别</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="alt" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">每日大赛常见问题</h2>
+        <p>以下是参赛者问得最多的几个问题。如果你的疑问不在这里，可以在赛事资讯下方联系运营人员，或在赛前签到现场向裁判组咨询。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">51今日大赛每天几点开赛？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">每日大赛通常在上午 10:00 开放签到，14:00 正式开赛，晚间 21:30 公布当日成绩。团队成员赛安排在 19:00，具体以当日赛程公告为准。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">新手参加每日大赛需要准备什么？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">完成实名注册、选择参赛组别、提交报名表即可。建议提前阅读规则说明，并保留参赛作品的原始素材。新人体验组不要求历史成绩，首次参加也能顺利完赛。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何查询51今日大赛的历史赛果？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">在赛果速览板块使用标签筛选，或在本页赛程表中搜索日期与组别，即可查看对应的每日大赛成绩记录。成绩数据保留完整，可追溯至赛季开始时间。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">报名后临时有事可以调整组别吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以在赛前三小时前调整一次组别，开赛后不可更改。若当日无法到场，请在签到截止前取消报名，以免影响累计参赛记录。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">对成绩有异议怎么处理？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a">成绩公布后 30 分钟内可向现场裁判组提出书面申诉，裁判组将调取计时与录像记录复核。复核结果以裁判组最终公示为准，申诉不影响后续参赛资格。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51今日大赛</h4>
+        <p style="font-size:.9rem;max-width:38ch">每天一场，规则公开、成绩可查的每日大赛。我们负责把赛程、报名和赛果说清楚，剩下的交给你的坚持。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">大赛简介</a></li>
+          <li><a href="#schedule">每日赛程</a></li>
+          <li><a href="#join">参赛方式</a></li>
+          <li><a href="#results">赛果速览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>赛事支持</h4>
+        <ul>
+          <li><a href="#news">赛事资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">报名入口</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 51今日大赛 · 每日大赛官方信息页</span>
+      <span>更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 900){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰';
+    }
+  });
+
+  // Toast
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // 赛程筛选
+  var chips = document.querySelectorAll('#schedule .chip');
+  var rows = document.querySelectorAll('#scheduleTable tbody tr');
+  var searchInput = document.getElementById('scheduleSearch');
+  var clearBtn = document.getElementById('clearSearch');
+  var emptyMsg = document.getElementById('scheduleEmpty');
+  var activeGroup = 'all';
+
+  function applyScheduleFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    rows.forEach(function(tr){
+      var group = tr.getAttribute('data-group');
+      var text = tr.textContent.toLowerCase();
+      var okGroup = (activeGroup === 'all') || (group === activeGroup);
+      var okKw = !kw || text.indexOf(kw) !== -1;
+      var show = okGroup && okKw;
+      tr.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyMsg.hidden = visible !== 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      activeGroup = c.getAttribute('data-group');
+      applyScheduleFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyScheduleFilter);
+  clearBtn.addEventListener('click', function(){
+    searchInput.value = '';
+    applyScheduleFilter();
+    toast('已清除搜索关键词');
+  });
+
+  // 赛果标签筛选
+  var rChips = document.querySelectorAll('[data-rfilter]');
+  var rCards = document.querySelectorAll('#resultGrid .result-card');
+  var rEmpty = document.getElementById('resultEmpty');
+  rChips.forEach(function(c){
+    c.addEventListener('click', function(){
+      rChips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      var key = c.getAttribute('data-rfilter');
+      var visible = 0;
+      rCards.forEach(function(card){
+        var show = (key === 'all') || (card.getAttribute('data-rgroup') === key);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      rEmpty.hidden = visible !== 0;
+    });
+  });
+
+  // 点赞 / 收藏 / 复制链接
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('.mini');
+    if(!btn) return;
+
+    if(btn.classList.contains('like')){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10);
+      var liked = btn.classList.contains('liked');
+      if(liked){
+        btn.classList.remove('liked');
+        span.textContent = base;
+      }else{
+        btn.classList.add('liked');
+        span.textContent = base + 1;
+        toast('已为这场每日大赛点赞');
+      }
+    }
+
+    if(btn.classList.contains('save')){
+      var saved = btn.classList.toggle('saved');
+      btn.innerHTML = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已收藏该赛果' : '已取消收藏');
+    }
+
+    if(btn.classList.contains('copy')){
+      var link = location.origin + location.pathname + (btn.getAttribute('data-link') || '');
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          toast('链接已复制到剪贴板');
+        }).catch(function(){
+          toast('链接：' + link);
+        });
+      }else{
+        toast('链接：' + link);
+      }
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
